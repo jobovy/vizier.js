@@ -21,8 +21,8 @@
   },
   "homepage": "https://github.com/jobovy/vizier.js#readme",
   "devDependencies": {
-    "@cypress/code-coverage": "^3.8.2",
-    "cypress": "^5.4.0",
-    "nyc": "^15.1.0"
+    "@cypress/code-coverage": "^4.0.3",
+    "cypress": "^15.17.0",
+    "nyc": "^18.0.0"
   }
 }
